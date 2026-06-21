@@ -1,0 +1,59 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.card:hover {
+  border-color: rgba(255,107,107,0.25);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.icon { font-size: 1.3rem; }
+.cardTitle {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.bars { display: flex; flex-direction: column; gap: 14px; }
+
+.barRow {}
+.barMeta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.barName {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.barPct {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--coral);
+}
+.barTrack {
+  height: 4px;
+  background: var(--bg-subtle);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.barFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--coral), #ff9a5c);
+  border-radius: 99px;
+  transition: width 0.9s cubic-bezier(0.4,0,0.2,1);
+}
